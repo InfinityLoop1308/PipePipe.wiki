@@ -1,0 +1,13 @@
+# Errors
+
+## java.lang.OutOfMemoryError
+
+### Type 1
+
+<details>
+<summary>Pattern</summary>
+Failed to allocate a .* okio\.RealBufferedSource\.read\(RealBufferedSource\.kt:39\).*okhttp3\.internal\.http2\.Http2Stream\$FramingSource\.receive\$okhttp\(Http2Stream\.kt:445\)
+</details>
+
+Memory leak caused by some bad designed legacy code. See https://github.com/TeamNewPipe/NewPipe/issues/10496.
+Rewriting such codes, especially the feed fetcher, is a big work and not planned at this time. It is recommended not to depend on the feeds.
