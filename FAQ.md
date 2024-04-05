@@ -6,7 +6,7 @@
 
 <details>
 <summary>Pattern</summary>
-Failed to allocate a .* okio\.RealBufferedSource\.read\(RealBufferedSource\.kt:39\).*okhttp3\.internal\.http2\.Http2Stream\$FramingSource\.receive\$okhttp\(Http2Stream\.kt:445\)
+<code>Failed to allocate a .* okio\.RealBufferedSource\.read\(RealBufferedSource\.kt:39\).*okhttp3\.internal\.http2\.Http2Stream\$FramingSource\.receive\$okhttp\(Http2Stream\.kt:445\)</code>
 </details>
 
 Memory leak caused by some bad designed legacy code. See https://github.com/TeamNewPipe/NewPipe/issues/10496.
@@ -18,5 +18,7 @@ Rewriting such codes, especially the feed fetcher, is a big work and not planned
 
 <details>
 <summary>Pattern</summary>
-Dummy
+<code>Dummy</code>
 </details>
+
+For debugging purpose. Ignore it.
