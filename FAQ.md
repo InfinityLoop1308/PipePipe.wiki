@@ -1,3 +1,9 @@
+# Troubleshooting
+
+## Crash without any bug report
+
+Please download [LogFox](https://f-droid.org/en/packages/com.f0x1d.logfox/), keep it running and retry. You will get a error report so that you can raise an issue with that.
+
 # Errors
 
 ## java.lang.OutOfMemoryError
