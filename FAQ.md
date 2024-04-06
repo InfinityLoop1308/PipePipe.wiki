@@ -38,4 +38,4 @@ For debugging purpose. Ignore it.
 <code>Comparison method violates its general contract!</code>
 </details>
 
-In 3.4.0 'Old First' is set as the default sorting method for bookmarked playlists. Under certain circumstances it will crash when you change its order. If it occurs please set the sorting mode of the playlist in  Setting -> appearance -> Playlist sorting mode -> Newest first. The bug will be fixed in the next version.
+In 3.4.0 'Old First' is set as the default sorting method for bookmarked playlists but there are some bugs. The apk has been updated to a bug free version so please redownload it.
