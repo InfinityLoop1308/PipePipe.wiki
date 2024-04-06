@@ -28,3 +28,14 @@ Rewriting such codes, especially the feed fetcher, is a big work and not planned
 </details>
 
 For debugging purpose. Ignore it.
+
+## java.lang.IllegalArgumentException
+
+### IAE-1
+
+<details>
+<summary>Pattern</summary>
+<code>Comparison method violates its general contract!</code>
+</details>
+
+In 3.4.0 'Old First' is set as the default sorting method for bookmarked playlists. Under certain circumstances it will crash when you change its order. If it occurs please set the sorting mode of the playlist in  Setting -> appearance -> Playlist sorting mode -> Newest first. The bug will be fixed in the next version.
