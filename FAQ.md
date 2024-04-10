@@ -39,3 +39,14 @@ For debugging purpose. Ignore it.
 </details>
 
 In 3.4.0 'Old First' is set as the default sorting method for bookmarked playlists but there are some bugs. The apk has been updated to a bug free version so please redownload it.
+
+## com.google.android.exoplayer2.ExoPlaybackException
+
+### EXO-1
+
+<details>
+<summary>Pattern</summary>
+<code>MediaCodecVideoRenderer error</code>
+</details>
+
+See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-1925313728).
