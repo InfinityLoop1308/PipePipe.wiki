@@ -3,6 +3,7 @@
 ## Crash without any bug report
 
 Please download [LogFox](https://f-droid.org/en/packages/com.f0x1d.logfox/), keep it running and retry. You will get a error report so that you can raise an issue with that.
+*Your device doesn't have to be rooted.
 
 # Errors
 
@@ -62,4 +63,4 @@ See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-
 
 BiliBili has a strict risk control mechanism. The anonymous method we use does not transmit any personal information, so it may be intercepted probabilistically. If this error occurs when accessing an individual channel page, it can usually be resolved by retrying. Another situation is trying to retrieve updates for all the channels you follow - this will lead to a large number of requests, and almost 100% will be detected by the risk control system and block your IP. Once blocked, it usually takes a few hours to recover, during which time you will not be able to access the channels, and it may also affect other functions such as search. If you often fetch channel updates, **AVOID** following more than 10 BiliBili channels in your channel group. If possible, it's best to keep it to under 5 to ensure stability.
 
-We plan to enable an optional update method for logged-in accounts in the future, which will avoid this issue, but it will take time.
+We plan to enable an optional update method for logged-in accounts in the future, which might avoid this issue, but it will take time.
