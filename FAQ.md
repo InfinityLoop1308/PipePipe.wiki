@@ -49,7 +49,7 @@ In 3.4.0 'Old First' is set as the default sorting method for bookmarked playlis
 <code>MediaCodecVideoRenderer error</code>
 </details>
 
-See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-1925313728).
+See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-1925313728). If you still see this error after setting the option, unfortunately your device don't have the ability to decode the video, so you can not watch it.
 
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
 
