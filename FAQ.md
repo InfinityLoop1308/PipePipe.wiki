@@ -39,7 +39,16 @@ For debugging purpose. Ignore it.
 <code>Comparison method violates its general contract!</code>
 </details>
 
-In 3.4.0 'Old First' is set as the default sorting method for bookmarked playlists but there are some bugs. The apk has been updated to a bug free version so please redownload it.
+Please redownload the latest version.
+
+### IAE-2
+
+<details>
+<summary>Pattern</summary>
+<code>Player is accessed on the wrong thread.</code>
+</details>
+
+Please redownload the latest version.
 
 ## com.google.android.exoplayer2.ExoPlaybackException
 
