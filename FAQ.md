@@ -61,6 +61,21 @@ Please redownload the latest version.
 
 See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-1925313728). If you still see this error after setting the option, unfortunately your device don't have the ability to decode the video, so you can not watch it.
 
+### EXO-2
+
+<details>
+<summary>Pattern</summary>
+<code>InvalidResponseCodeException: Response code: 403</code>
+</details>
+
+v3.4.3 or lower:
+
+Update to the latest version.
+
+v3.5.0 or higher:
+
+See [this](https://github.com/InfinityLoop1308/PipePipe/wiki/FAQ/_edit#cnae-y-1).
+
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
 
 ### PE-B-1
@@ -73,3 +88,17 @@ See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-
 BiliBili has a strict risk control mechanism. The anonymous method we use does not transmit any personal information, so it may be intercepted probabilistically. If this error occurs when accessing an individual channel page, it can usually be resolved by retrying. Another situation is trying to retrieve updates for all the channels you follow - this will lead to a large number of requests, and almost 100% will be detected by the risk control system and block your IP. Once blocked, it usually takes a few hours to recover, during which time you will not be able to access the channels, and it may also affect other functions such as search. If you often fetch channel updates, **AVOID** following more than 10 BiliBili channels in your channel group. If possible, it's best to keep it to under 5 to ensure stability.
 
 We plan to enable an optional update method for logged-in accounts in the future, which might avoid this issue, but it will take time.
+
+## org.schabi.newpipe.extractor.exceptions.ContentNotAvailableException
+
+### CNAE-Y-1
+
+<details>
+<summary>Pattern</summary>
+<code>Sign in to confirm that you're not a bot</code>
+</details>
+
+YouTube has introduced new risk control mechanisms that automatically block "robot-like" requests based on IP addresses, causing certain videos to be unavailable or only playable for one minute. This risk control also applies to web pages, so there is no way to bypass it unless YouTube modifies its risk control mechanisms.
+If you encounter this issue, you can:
+- Change your IP address (e.g., use a VPN)
+- Give up on playing this video; usually, other videos are not affected. The block on this video will typically be lifted after a few hours or a day.
