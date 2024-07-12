@@ -85,7 +85,7 @@ Update to the latest version.
 
 v3.5.0 or higher:
 
-See [this](https://github.com/InfinityLoop1308/PipePipe/wiki/FAQ/_edit#cnae-y-1).
+See [this](#cnae-y-1).
 
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
 
