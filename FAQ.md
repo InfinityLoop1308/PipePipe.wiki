@@ -98,6 +98,8 @@ See [this](#cnae-y-1).
 
 The stream currently playing is buffering for 10+ second and PipePipe decides to stop it. This usually happens because the service you are using is in an unstable state.
 
+As of 7/12/24, it is related to [this](#cnae-y-1)
+
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
 
 ### PE-B-1
