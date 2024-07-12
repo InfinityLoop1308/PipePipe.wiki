@@ -109,7 +109,8 @@ We plan to enable an optional update method for logged-in accounts in the future
 <code>Sign in to confirm that you're not a bot</code>
 </details>
 
-YouTube has introduced new risk control mechanisms that automatically block "robot-like" requests based on IP addresses, causing certain videos to be unavailable or only playable for one minute. This risk control also applies to web pages, so there is no way to bypass it unless YouTube modifies its risk control mechanisms.
-If you encounter this issue, you can:
+YouTube has introduced new risk control mechanisms that automatically block "robot-like" requests based on IP addresses, causing certain videos to be unavailable or only playable for one minute. I am working on a new version, which should be able to avoid the problem.
+
+If you encounter this issue, currently you can:
 - Change your IP address (e.g., use a VPN)
-- Give up on playing this video; usually, other videos are not affected. The block on this video will typically be lifted after a few hours or a day.
+- Setting -> History and Cache -> Wipe Cached Data
