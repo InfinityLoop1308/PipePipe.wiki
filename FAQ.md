@@ -39,7 +39,7 @@ For debugging purpose. Ignore it.
 <code>Comparison method violates its general contract!</code>
 </details>
 
-Please redownload the latest version.
+Please download the latest version.
 
 ### IAE-2
 
@@ -48,7 +48,18 @@ Please redownload the latest version.
 <code>Player is accessed on the wrong thread.</code>
 </details>
 
-Please redownload the latest version.
+Please download the latest version.
+
+## java.lang.NullPointerException
+
+### NPE-1
+
+<details>
+<summary>Pattern</summary>
+<code>PermissionHelper.showPopupEnablementToast</code>
+</details>
+
+Please grant the app 'Display over other apps' permission.
 
 ## com.google.android.exoplayer2.ExoPlaybackException
 
