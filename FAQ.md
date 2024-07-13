@@ -85,7 +85,11 @@ Update to the latest version.
 
 v3.5.0 or higher:
 
-See [this](#cnae-y-1).
+YouTube has introduced new risk control mechanisms that automatically block "robot-like" requests based on IP addresses, causing certain videos to be unavailable or only playable for one minute. I am working on a new version, which should be able to avoid the problem.
+
+If you encounter this issue, currently you can:
+- Change your IP address (e.g., use a VPN)
+- Setting -> History and Cache -> Wipe Cached Data
 
 ## com.google.android.exoplayer2.PlaybackException
 
@@ -122,8 +126,4 @@ We plan to enable an optional update method for logged-in accounts in the future
 <code>Sign in to confirm that you're not a bot</code>
 </details>
 
-YouTube has introduced new risk control mechanisms that automatically block "robot-like" requests based on IP addresses, causing certain videos to be unavailable or only playable for one minute. I am working on a new version, which should be able to avoid the problem.
-
-If you encounter this issue, currently you can:
-- Change your IP address (e.g., use a VPN)
-- Setting -> History and Cache -> Wipe Cached Data
+Please update to the latest version.
