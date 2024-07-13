@@ -9,7 +9,7 @@ Please download [LogFox](https://f-droid.org/en/packages/com.f0x1d.logfox/), kee
 
 ## java.lang.OutOfMemoryError
 
-### OOM-1
+### OOM-1-240713
 
 <details>
 <summary>Pattern</summary>
@@ -21,7 +21,7 @@ Rewriting such codes, especially the feed fetcher, is a big work and not planned
 
 ## java.lang.RuntimeException
 
-### RE-1
+### RE-1-240713
 
 <details>
 <summary>Pattern</summary>
@@ -32,7 +32,7 @@ For debugging purpose. Ignore it.
 
 ## java.lang.IllegalArgumentException
 
-### IAE-1
+### IAE-1-240713
 
 <details>
 <summary>Pattern</summary>
@@ -41,7 +41,7 @@ For debugging purpose. Ignore it.
 
 Please download the latest version.
 
-### IAE-2
+### IAE-2-240713
 
 <details>
 <summary>Pattern</summary>
@@ -52,7 +52,7 @@ Please download the latest version.
 
 ## java.lang.NullPointerException
 
-### NPE-1
+### NPE-1-240713
 
 <details>
 <summary>Pattern</summary>
@@ -63,7 +63,7 @@ Please grant the app 'Display over other apps' permission.
 
 ## com.google.android.exoplayer2.ExoPlaybackException
 
-### EXO-1
+### EXO-1-240713
 
 <details>
 <summary>Pattern</summary>
@@ -72,7 +72,7 @@ Please grant the app 'Display over other apps' permission.
 
 See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-1925313728). If you still see this error after setting the option, unfortunately your device don't have the ability to decode the video, so you can not watch it.
 
-### EXO-2
+### EXO-2-240713
 
 <details>
 <summary>Pattern</summary>
@@ -93,7 +93,7 @@ If you encounter this issue, currently you can:
 
 ## com.google.android.exoplayer2.PlaybackException
 
-### PE-1
+### PE-1-240713
 
 <details>
 <summary>Pattern</summary>
@@ -106,7 +106,7 @@ As of 7/12/24, it is related to [this](#cnae-y-1)
 
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
 
-### PE-B-1
+### PE-B-1-240713
 
 <details>
 <summary>Pattern</summary>
@@ -119,7 +119,7 @@ We plan to enable an optional update method for logged-in accounts in the future
 
 ## org.schabi.newpipe.extractor.exceptions.ContentNotAvailableException
 
-### CNAE-Y-1
+### CNAE-Y-1-240713
 
 <details>
 <summary>Pattern</summary>
