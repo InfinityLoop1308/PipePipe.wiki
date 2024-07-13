@@ -79,17 +79,7 @@ See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-
 <code>InvalidResponseCodeException: Response code: 403</code>
 </details>
 
-v3.4.3 or lower:
-
-Update to the latest version.
-
-v3.5.0 or higher:
-
-YouTube has introduced new risk control mechanisms that automatically block "robot-like" requests based on IP addresses, causing certain videos to be unavailable or only playable for one minute. I am working on a new version, which should be able to avoid the problem.
-
-If you encounter this issue, currently you can:
-- Change your IP address (e.g., use a VPN)
-- Setting -> History and Cache -> Wipe Cached Data
+Please update to the latest version (>= v3.5.1)
 
 ## com.google.android.exoplayer2.PlaybackException
 
@@ -101,8 +91,6 @@ If you encounter this issue, currently you can:
 </details>
 
 The stream currently playing is buffering for 10+ second and PipePipe decides to stop it. This usually happens because the service you are using is in an unstable state.
-
-As of 7/12/24, it is related to [this](#cnae-y-1)
 
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
 
