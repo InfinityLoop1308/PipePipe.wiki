@@ -72,24 +72,28 @@ Please grant the app 'Display over other apps' permission.
 
 See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-1925313728). If you still see this error after setting the option, unfortunately your device don't have the ability to decode the video, so you can not watch it.
 
-### EXO-2-240713
+### EXO-2-240725
 
 <details>
 <summary>Pattern</summary>
 <code>InvalidResponseCodeException: Response code: 403</code>
 </details>
 
-Please update to the latest version (>= v3.5.1)
+Please update to the latest version (>= v3.6.1)
 
 ## com.google.android.exoplayer2.PlaybackException
 
-### PE-1-240713
+### PE-1-240725
 
 <details>
 <summary>Pattern</summary>
 <code>org.schabi.newpipe.player.Player.onBroadcastReceived</code>
 </details>
 
+3.6.0 or lower:
+Please update to the latest version (>= v3.6.1)
+
+3.6.1 or higher:
 The stream currently playing is buffering for 10+ second and PipePipe decides to stop it. This usually happens because the service you are using is in an unstable state.
 
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
@@ -114,4 +118,4 @@ We plan to enable an optional update method for logged-in accounts in the future
 <code>Sign in to confirm that you're not a bot</code>
 </details>
 
-Please update to the latest version.
+Please update to the latest version. 
