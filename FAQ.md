@@ -71,11 +71,14 @@ Please grant the app 'Display over other apps' permission.
 </details>
 
 Try to enable some preference:
+
 Settings -> Video & Audio-> ExoSettings
+
 'Use Exoplayer's decoder fallback feature' / 'Always use ExoPlayer's video output surface setting workaround' ,
 
 
 If it doesn't work, unfortunately your device don't have the ability to decode the video in-app. 
+
 You can still watch the video by opening it in external players (like VLC)
 
 ### EXO-2-240725
