@@ -78,24 +78,28 @@ Settings -> Video & Audio-> ExoSettings
 If it doesn't work, unfortunately your device don't have the ability to decode the video in-app. 
 You can still watch the video by opening it in external players (like VLC)
 
-### EXO-2-240713
+### EXO-2-240725
 
 <details>
 <summary>Pattern</summary>
 <code>InvalidResponseCodeException: Response code: 403</code>
 </details>
 
-Please update to the latest version.
+Please update to the latest version (>= v3.6.1)
 
 ## com.google.android.exoplayer2.PlaybackException
 
-### PE-1-240713
+### PE-1-240725
 
 <details>
 <summary>Pattern</summary>
 <code>org.schabi.newpipe.player.Player.onBroadcastReceived</code>
 </details>
 
+3.6.0 or lower:
+Please update to the latest version (>= v3.6.1)
+
+3.6.1 or higher:
 The stream currently playing is buffering for 10+ second and PipePipe decides to stop it. This usually happens because the service you are using is in an unstable state.
 
 ## org.schabi.newpipe.extractor.exceptions.ParsingException
