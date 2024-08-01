@@ -63,14 +63,20 @@ Please grant the app 'Display over other apps' permission.
 
 ## com.google.android.exoplayer2.ExoPlaybackException
 
-### EXO-1-240713
+### EXO-1-240801
 
 <details>
 <summary>Pattern</summary>
 <code>MediaCodecVideoRenderer error</code>
 </details>
 
-See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-1925313728). If you still see this error after setting the option, unfortunately your device don't have the ability to decode the video, so you can not watch it.
+Try to enable some preference:
+Settings -> Video & Audio-> ExoSettings
+'Use Exoplayer's decoder fallback feature' / 'Always use ExoPlayer's video output surface setting workaround' ,
+
+
+If it doesn't work, unfortunately your device don't have the ability to decode the video in-app. 
+You can still watch the video by opening it in external players (like VLC)
 
 ### EXO-2-240713
 
@@ -79,7 +85,7 @@ See [this](https://github.com/InfinityLoop1308/PipePipe/issues/211#issuecomment-
 <code>InvalidResponseCodeException: Response code: 403</code>
 </details>
 
-Please update to the latest version (>= v3.5.1)
+Please update to the latest version.
 
 ## com.google.android.exoplayer2.PlaybackException
 
@@ -107,11 +113,11 @@ We plan to enable an optional update method for logged-in accounts in the future
 
 ## org.schabi.newpipe.extractor.exceptions.ContentNotAvailableException
 
-### CNAE-Y-1-240713
+### CNAE-Y-1-240801
 
 <details>
 <summary>Pattern</summary>
 <code>Sign in to confirm that you're not a bot</code>
 </details>
 
-Please update to the latest version.
+Your IP address has been temporarily banned by YouTube, please try again later.
