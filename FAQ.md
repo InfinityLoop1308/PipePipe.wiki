@@ -128,3 +128,14 @@ We plan to enable an optional update method for logged-in accounts in the future
 </details>
 
 Your IP address has been temporarily banned by YouTube, please try again later.
+
+## org.schabi.newpipe.extractor.exceptions.ExtractionException
+### EE-N-1-240806
+
+<details>
+<summary>Pattern</summary>
+<code>Token expired. Please retry</code>
+</details>
+
+If this error keeps appearing, it means your IP address has been blocked by Niconico's risk control system. You need to change your IP address (for example, by using a VPN).
+
