@@ -127,7 +127,13 @@ We plan to enable an optional update method for logged-in accounts in the future
 <code>Sign in to confirm that you're not a bot</code>
 </details>
 
-Your IP address has been temporarily banned by YouTube, please try again later.
+We have noticed that many users are reporting the "Sign in to confirm you are not a bot" issue. This problem prevents users from watching YouTube videos.
+
+YouTube has implemented a new aggressive risk control strategy to block access from any "suspicious" IP addresses. If you encounter this issue, currently the only way to bypass this restriction is to use a VPN.
+
+I am continuously monitoring this issue. A possible solution might be to integrate OAuth into PipePipe, but it will take time to determine if this is the best approach.
+
+In the meantime, please be patient.
 
 ## org.schabi.newpipe.extractor.exceptions.ExtractionException
 ### EE-N-1-240806
