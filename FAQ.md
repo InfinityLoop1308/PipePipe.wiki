@@ -120,7 +120,7 @@ We plan to enable an optional update method for logged-in accounts in the future
 
 ## org.schabi.newpipe.extractor.exceptions.ContentNotAvailableException
 
-### CNAE-Y-1-240801
+### CNAE-Y-1-240914
 
 <details>
 <summary>Pattern</summary>
