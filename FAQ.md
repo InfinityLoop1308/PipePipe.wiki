@@ -120,20 +120,15 @@ We plan to enable an optional update method for logged-in accounts in the future
 
 ## org.schabi.newpipe.extractor.exceptions.ContentNotAvailableException
 
-### CNAE-Y-1-240914
+### CNAE-Y-1-240927
 
 <details>
 <summary>Pattern</summary>
 <code>Sign in to confirm that you're not a bot</code>
 </details>
 
-We have noticed that many users are reporting the "Sign in to confirm you are not a bot" issue. This problem prevents users from watching YouTube videos.
-
-YouTube has implemented a new aggressive risk control strategy to block access from any "suspicious" IP addresses. If you encounter this issue, currently the only way to bypass this restriction is to use a VPN.
-
-I am continuously monitoring this issue. A possible solution might be to integrate OAuth into PipePipe, but it will take time to determine if this is the best approach.
-
-In the meantime, please be patient.
+Your IP is banned by YouTube. Please update to 3.8.2 and sign in to avoid the problem.
+(Settings -> Account -> YouTube)
 
 ## org.schabi.newpipe.extractor.exceptions.ExtractionException
 ### EE-N-1-240806
