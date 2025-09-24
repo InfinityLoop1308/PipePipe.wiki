@@ -1,7 +1,3 @@
-## 250718
+## 250924
 
-The channel 'Content Available' error has been fixed in version 4.6.0
-
-## 250620
-
-The logged in 360p issue has been fixed. Please update to the latest 4.5.0 and you can login as before.
+Recent changes to YouTube are causing video extraction failures when using logged-in credentials. For now, please do NOT log in, or you may not be able to watch any videos. If you're already logged in, please LOG OUT.
