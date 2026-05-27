@@ -1,7 +1,5 @@
-## 260421
+## 260527
 
-Due to a YouTube caching rule, you might occasionally encounter a playback failure with "Source Error" if logged in to YouTube. If this happens, please force close the app and reopen it. We are working on a fix for the next update.
+YouTube's update from yesterday completely blocked the extraction method we used in version 5.1.0. 
 
-## 260406
-
-Important: If you logged in to YouTube before we disable the login, you must log out first (and log in again if needed), or you will not able to play any video in 4.9.0.
+The issue has now been resolved by switching to a new, more stable extraction method. Please update to version 5.1.1 to continue using PipePipe.
