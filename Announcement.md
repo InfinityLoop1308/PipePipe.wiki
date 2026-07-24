@@ -1,5 +1,3 @@
-## 260527
+## 260724
 
-YouTube's update from yesterday completely blocked the extraction method we used in version 5.1.0. 
-
-The issue has now been resolved by switching to a new, more stable extraction method. Please update to version 5.1.1 to continue using PipePipe.
+In 5.2.4, if YouTube videos consistently stop playing at 0:59, please either clear the app cache or enable "YouTube Visitor Data" under Advanced settings, then restart the app.
