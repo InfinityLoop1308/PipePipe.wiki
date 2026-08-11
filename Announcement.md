@@ -1,6 +1,6 @@
 ## 260811
 
-We have received many reports of YouTube videos showing "Content Unavailable". It has been confirmed that YouTube is A/B testing a block on the extraction endpoint we use for logged-in users. For now, if you are affected, please log out.
+We have received many reports of YouTube videos showing "Content Unavailable". It seems like YouTube is A/B testing a block on the extraction endpoint we use for logged-in users. For now, if you are affected, please log out. We are currently investigating the issue.
 
 ## 260808
 
