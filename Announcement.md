@@ -1,3 +1,3 @@
-## 261106
+## 261118
 
-Our Ko-Fi donation page was wrongly suspended for nearly two weeks due to a platform issue. It is back up now.
+We have noticed that some users may encounter playback errors randomly when using the mweb(SABR) endpoint for YouTube. This is due to a recent YouTube change. A patch is included in 5.6.0-beta5 and we'll release a new version once confirmed.
